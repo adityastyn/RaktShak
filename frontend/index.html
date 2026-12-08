@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RaktShak | Central Blood Bank Operations</title>
+  <meta name="description" content="High-Performance Blood Bank Management System with Real-Time State Synchronization and Geospatial Matching" />
+  <link rel="stylesheet" href="css/dashboard.css" />
+</head>
+<body>
+
+  <!-- =====================================================================
+       1. LOGIN OVERLAY
+       ===================================================================== -->
+  <div id="login-screen">
+    <div class="login-card">
+      <div class="logo">🩸</div>
+      <h1>RaktShak</h1>
+      <p class="tagline">Central Blood Bank Operations Portal</p>
+
+      <form id="login-form">
+        <div class="form-group">
+          <label for="login-username">Hospital Node User</label>
+          <input type="text" id="login-username" value="hospital_1" placeholder="e.g. hospital_1" required autocomplete="username" />
+        </div>
+
+        <div class="form-group">
+          <label for="login-password">Password</label>
+          <input type="password" id="login-password" value="raktshak_1" placeholder="••••••••" required autocomplete="current-password" />
+        </div>
+
+        <div id="login-error" class="login-error"></div>
+
+        <button type="submit" id="login-submit-btn" class="btn-login">
+          Sign In to Portal
+        </button>
+
+        <p style="margin-top: var(--space-4); font-size: 11px; color: #64748B;">
+          Demo Node: <code>hospital_1</code> / <code>raktshak_1</code>
+        </p>
+      </form>
+    </div>
+  </div>
+
+  <!-- =====================================================================
+       2. MAIN APP SHELL
+       ===================================================================== -->
+  <div id="app-shell">
+
+    <!-- ── Left Sidebar Navigation ────────────────────────────────────── -->
+    <aside class="sidebar">
+      <div class="sidebar-header">
+        <div class="sidebar-logo">🩸</div>
+        <div>
+          <h2>RaktShak</h2>
+          <div class="subtitle">Mumbai Node Operations</div>
+        </div>
+      </div>
+
+      <div class="sidebar-section">
+        <div class="sidebar-section-label">Workspaces</div>
+        <button class="sidebar-nav-item active" data-tab="inventory">
+          <span>📊</span>
+          <span>Inventory Matrix</span>
+        </button>
+        <button class="sidebar-nav-item" data-tab="requests">
+          <span>📋</span>
+          <span>Blood Requests</span>
+        </button>
+        <button class="sidebar-nav-item" data-tab="matching">
+          <span>⚡</span>
+          <span>Donor Matcher</span>
+        </button>
+        <button class="sidebar-nav-item" data-tab="alerts">
+          <span>🔔</span>
+          <span>Alerts & Events</span>
+        </button>
+      </div>
+
+      <div class="sidebar-footer">
+        <div class="hospital-name" id="sidebar-hospital-name">Lilavati Hospital</div>
+        <div id="sidebar-username">@hospital_1</div>
+        <button id="logout-btn" class="btn btn-secondary btn-sm" style="width: 100%; justify-content: center; background: rgba(255,255,255,0.06); color: #CBD5E1; border: 1px solid rgba(255,255,255,0.1); margin-top: 10px;">
+          Sign Out
+        </button>
+      </div>
+    </aside>
+
+    <!-- ── Main Workspace Area ────────────────────────────────────────── -->
+    <div class="main-area">
+
+      <!-- Topbar Header -->
+      <header class="topbar">
+        <div class="topbar-title" id="page-heading">Inventory Matrix</div>
+
+        <div class="topbar-right">
+          <!-- Live SSE Status Indicator -->
+          <div id="sse-status-badge" class="sse-badge disconnected">
+            <span class="dot"></span>
+            <span id="sse-status-text">Connecting...</span>
+          </div>
+
+          <!-- Quick Action: Launch Donor Matcher -->
+          <button id="open-matcher-btn" class="btn btn-primary btn-sm">
+            ⚡ Quick Match
+          </button>
+        </div>
+      </header>
+
+      <!-- Main Content Viewport -->
+      <main class="content-viewport">
+
+        <!-- Top Metrics Overview Bar (Visible on all views) -->
+        <div class="summary-cards">
+          <div class="summary-card">
+            <div class="card-label">Node Available Units</div>
+            <div id="stat-total-units" class="card-value">0</div>
+            <div class="card-sub">Current hospital reserves</div>
+          </div>
+          <div class="summary-card">
+            <div class="card-label">Critical Deficits</div>
+            <div id="stat-critical-slots" class="card-value critical">0</div>
+            <div class="card-sub">Slots below safety threshold</div>
+          </div>
+          <div class="summary-card">
+            <div class="card-label">Active Requests</div>
+            <div id="stat-active-requests" class="card-value" style="color: #2563EB;">0</div>
+            <div class="card-sub">Network emergency needs</div>
+          </div>
+          <div class="summary-card">
+            <div class="card-label">Verified Regional Donors</div>
+            <div id="stat-donors-pool" class="card-value">15,000</div>
+            <div class="card-sub">Mumbai registered pool</div>
+          </div>
+        </div>
+
+        <!-- ── TAB 1: Inventory Matrix View ── -->
+        <div id="tab-inventory" class="tab-content-view">
+          <div id="inventory-view">
+            <!-- Rendered by inventoryGrid.js -->
+          </div>
+        </div>
+
+        <!-- ── TAB 2: Active Blood Requests View ── -->
+        <div id="tab-requests" class="tab-content-view" style="display: none;">
+          <div id="requests-container">
+            <!-- Rendered by requestList.js -->
+          </div>
+        </div>
+
+        <!-- ── TAB 3: Donor Matcher View ── -->
+        <div id="tab-matching" class="tab-content-view" style="display: none;">
+          <div id="matcher-standalone-container">
+            <!-- Rendered by donorMatcher.js -->
+          </div>
+        </div>
+
+        <!-- ── TAB 4: Alerts & Notifications View ── -->
+        <div id="tab-alerts" class="tab-content-view" style="display: none;">
+          <div id="alerts-container">
+            <!-- Rendered by alertFeed.js -->
+          </div>
+        </div>
+
+        <!-- Geospatial Donor Matcher Modal (Modal trigger for 1-click matches) -->
+        <div id="matcher-container">
+          <!-- Rendered by donorMatcher.js -->
+        </div>
+
+      </main>
+
+    </div>
+  </div>
+
+  <!-- Entry Script (ES Module) -->
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

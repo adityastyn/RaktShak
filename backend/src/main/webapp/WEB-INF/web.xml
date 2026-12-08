@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app xmlns="https://jakarta.ee/xml/ns/jakartaee"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://jakarta.ee/xml/ns/jakartaee
+         https://jakarta.ee/xml/ns/jakartaee/web-app_6_0.xsd"
+         version="6.0">
+
+    <display-name>RaktShak Blood Bank Management System</display-name>
+
+    <!-- ─── Filters ─────────────────────────────────────────────────────── -->
+
+    <!-- CORS Filter: Allow frontend origin during development -->
+    <filter>
+        <filter-name>CorsFilter</filter-name>
+        <filter-class>com.raktshak.auth.CorsFilter</filter-class>
+        <init-param>
+            <param-name>allowedOrigin</param-name>
+            <param-value>http://localhost:3000</param-value>
+        </init-param>
+    </filter>
+    <filter-mapping>
+        <filter-name>CorsFilter</filter-name>
+        <url-pattern>/api/*</url-pattern>
+        <url-pattern>/sse/*</url-pattern>
+    </filter-mapping>
+
+    <!-- Basic Auth Filter: Validates Authorization header for all /api/* routes -->
+    <filter>
+        <filter-name>BasicAuthFilter</filter-name>
+        <filter-class>com.raktshak.auth.BasicAuthFilter</filter-class>
+    </filter>
+    <filter-mapping>
+        <filter-name>BasicAuthFilter</filter-name>
+        <url-pattern>/api/*</url-pattern>
+        <url-pattern>/sse/*</url-pattern>
+    </filter-mapping>
+
+    <!-- ─── Servlets ─────────────────────────────────────────────────────── -->
+
+    <!-- Hospital list + details -->
+    <servlet>
+        <servlet-name>HospitalServlet</servlet-name>
+        <servlet-class>com.raktshak.servlet.HospitalServlet</servlet-class>
+        <load-on-startup>1</load-on-startup>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>HospitalServlet</servlet-name>
+        <url-pattern>/api/hospitals</url-pattern>
+        <url-pattern>/api/hospitals/*</url-pattern>
+    </servlet-mapping>
+
+    <!-- Inventory read + update -->
+    <servlet>
+        <servlet-name>InventoryServlet</servlet-name>
+        <servlet-class>com.raktshak.servlet.InventoryServlet</servlet-class>
+        <load-on-startup>2</load-on-startup>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>InventoryServlet</servlet-name>
+        <url-pattern>/api/inventory</url-pattern>
+        <url-pattern>/api/inventory/*</url-pattern>
+    </servlet-mapping>
+
+    <!-- Donor matching engine -->
+    <servlet>
+        <servlet-name>MatchingServlet</servlet-name>
+        <servlet-class>com.raktshak.servlet.MatchingServlet</servlet-class>
+        <load-on-startup>3</load-on-startup>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>MatchingServlet</servlet-name>
+        <url-pattern>/api/match</url-pattern>
+    </servlet-mapping>
+
+    <!-- Blood request management -->
+    <servlet>
+        <servlet-name>RequestServlet</servlet-name>
+        <servlet-class>com.raktshak.servlet.RequestServlet</servlet-class>
+        <load-on-startup>4</load-on-startup>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>RequestServlet</servlet-name>
+        <url-pattern>/api/requests</url-pattern>
+        <url-pattern>/api/requests/*</url-pattern>
+    </servlet-mapping>
+
+    <!-- Alert history + acknowledgement -->
+    <servlet>
+        <servlet-name>AlertServlet</servlet-name>
+        <servlet-class>com.raktshak.servlet.AlertServlet</servlet-class>
+        <load-on-startup>5</load-on-startup>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>AlertServlet</servlet-name>
+        <url-pattern>/api/alerts</url-pattern>
+        <url-pattern>/api/alerts/*</url-pattern>
+    </servlet-mapping>
+
+    <!-- Server-Sent Events: real-time alerts + inventory push -->
+    <servlet>
+        <servlet-name>SSEServlet</servlet-name>
+        <servlet-class>com.raktshak.servlet.SSEServlet</servlet-class>
+        <async-supported>true</async-supported>
+        <load-on-startup>6</load-on-startup>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>SSEServlet</servlet-name>
+        <url-pattern>/sse/alerts</url-pattern>
+        <url-pattern>/sse/inventory</url-pattern>
+    </servlet-mapping>
+
+    <!-- ─── App Lifecycle Listeners ──────────────────────────────────────── -->
+    <listener>
+        <listener-class>com.raktshak.AppLifecycleListener</listener-class>
+    </listener>
+
+    <!-- ─── Session Config ───────────────────────────────────────────────── -->
+    <session-config>
+        <session-timeout>30</session-timeout>
+        <cookie-config>
+            <http-only>true</http-only>
+            <secure>false</secure><!-- Set true in production with HTTPS -->
+        </cookie-config>
+    </session-config>
+
+    <!-- ─── Error Pages ──────────────────────────────────────────────────── -->
+    <error-page>
+        <error-code>401</error-code>
+        <location>/api/errors/401</location>
+    </error-page>
+    <error-page>
+        <error-code>404</error-code>
+        <location>/api/errors/404</location>
+    </error-page>
+    <error-page>
+        <error-code>500</error-code>
+        <location>/api/errors/500</location>
+    </error-page>
+
+</web-app>

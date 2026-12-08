@@ -1,0 +1,28 @@
+# Maven / Java build outputs
+backend/target/
+*.class
+*.war
+*.jar
+*.ear
+
+# Logs
+*.log
+logs/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# IDEs & Editors
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+
+# OS files
+.DS_Store
+Thumbs.db

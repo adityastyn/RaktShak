@@ -1,0 +1,51 @@
+id,name,latitude,longitude,contact_info,locality,password_hash
+1,LifeLine Memorial Hospital,19.070245,72.877705,Phone: +919821604117 | Email: bb.lifeline_memorial_hospital@raktshak.org,LifeLine,053d33e7121664f0cebbb0ddb16686e8487e2bffabc84ca99a2d220c1250817b
+2,Ghatkopar Blood Bank & Trauma Centre,19.098499,72.994257,Phone: +918276773078 | Email: bb.ghatkopar_blood_bank_and_traum@raktshak.org,Ghatkopar,b2d03f982886f1435ce33391d2eaa62f73c31206c61067b54ec51f930c10b1cd
+3,Tata Memorial General Hospital,18.94956,72.880956,Phone: +917017113012 | Email: bb.tata_memorial_general_hospital@raktshak.org,Tata,c56affc4463959db63d5fde04ac27326e9d6743411311731fb7715af8596e88d
+4,CareFirst Super Speciality Hospital,18.901123,72.921827,Phone: +917750429433 | Email: bb.carefirst_super_speciality_hos@raktshak.org,CareFirst,254612c66ccc475f6d9df7541c77d3ffa0451b48c12c6b06d0670293e392de89
+5,Hinduja Super Speciality Hospital,19.133033,72.979307,Phone: +919721150183 | Email: bb.hinduja_super_speciality_hospi@raktshak.org,Hinduja,bd2ed9183d823c88ae2203e27403c905980472dad93df40419e2311edf1a880c
+6,Mira Road Medical Institute,19.101703,73.09971,Phone: +917750807656 | Email: bb.mira_road_medical_institute@raktshak.org,Mira Road,e2a9397b19c44879f7f61012a10e4511115fd560702584faf4165a88a5f138dd
+7,Nanavati Hospital & Research Centre,18.919376,72.79085,Phone: +919710641196 | Email: bb.nanavati_hospital_and_research@raktshak.org,Nanavati,13b7aadbbbea86a168f80c9d12c00c62ea9ec5770d58a68698fffea925286698
+8,Apex Medical Institute,19.131019,72.934872,Phone: +918232065158 | Email: bb.apex_medical_institute@raktshak.org,Apex,1c82c252000117a825e3a511f4d280b64eb6ac4d04555af86a00bfdce5248730
+9,Hinduja Memorial Hospital,19.069448,72.826157,Phone: +919323150360 | Email: bb.hinduja_memorial_hospital@raktshak.org,Hinduja,2b592f5ba005f260aab98341bb9d8e2f77093f52dac4f6e1e8a4bafbaa8e0f30
+10,Apex Charitable Hospital,19.26248,72.808858,Phone: +918235335532 | Email: bb.apex_charitable_hospital@raktshak.org,Apex,fb5689c72c8f4fa652716f3ed4fe1017df2ff8e55daa3ede2cb81ec512fbd273
+11,Tata Memorial Memorial Hospital,19.162222,72.841063,Phone: +919612618640 | Email: bb.tata_memorial_memorial_hospita@raktshak.org,Tata,e09928d7ad327e2a129d6576a59119f4dff083face033dc88ca89a704a534d2d
+12,Apex Hospital & Research Centre,19.161557,73.058682,Phone: +917826977887 | Email: bb.apex_hospital_and_research_cen@raktshak.org,Apex,c29504be5a84c442c16acd69c0af187da10930e290b5164d405495ea75103d58
+13,Cooper General Hospital,18.920884,72.911306,Phone: +917642116192 | Email: bb.cooper_general_hospital@raktshak.org,Cooper,378d502a1c198507d48e845bcf27bc73de6a6c121e2272ada85b7c090331096b
+14,Powai Blood Bank & Trauma Centre,19.158405,73.086289,Phone: +919891323800 | Email: bb.powai_blood_bank_and_trauma_ce@raktshak.org,Powai,011ebd6de05bfe97cf5d775f729cd6cb4a704a7b7d5c70babf6c2763ff439ce2
+15,Jupiter Hospital & Research Centre,18.966455,72.955431,Phone: +918363210612 | Email: bb.jupiter_hospital_and_research_@raktshak.org,Jupiter,1090c0f33e6ad666fdc52c6e2f99682fc37021e0f7f6b64a6723d575e8cb977a
+16,Hiranandani Super Speciality Hospital,19.079617,73.089993,Phone: +918533829119 | Email: bb.hiranandani_super_speciality_h@raktshak.org,Hiranandani,9f4f3359076f5df0229bb252f17133d1a088a0804ace09ccf6396256f7ca0baf
+17,Saifee Multi Speciality Hospital,18.890258,73.072357,Phone: +918493486519 | Email: bb.saifee_multi_speciality_hospit@raktshak.org,Saifee,738eb320793793fae86a0c245c1d603d42144ff9cfdda988cbaaf3845318de33
+18,Juhu Multi Speciality Hospital,19.119153,72.981469,Phone: +918401881090 | Email: bb.juhu_multi_speciality_hospital@raktshak.org,Juhu,99460db2a3b3aa4baca7b3f3e6d306c1967c0fd470146adbf3fd7de67db609cc
+19,Mira Road General Hospital,19.080522,72.91067,Phone: +918680922699 | Email: bb.mira_road_general_hospital@raktshak.org,Mira Road,22dd0d8e324c4a9dc9ec9b2d1f544188168f6f67814b0f83fe1a63f452d39357
+20,Bombay Medical Institute,18.891881,72.787971,Phone: +918540797696 | Email: bb.bombay_medical_institute@raktshak.org,Bombay,5df44c94cb68d882f787789126642e94bc0c21744b60456aa3104c8c0b73bdaa
+21,Ghatkopar Hospital & Research Centre,19.284625,72.892388,Phone: +917099497219 | Email: bb.ghatkopar_hospital_and_researc@raktshak.org,Ghatkopar,0990f2f06b95914fa64a92d07cdcba7d431320199fa5d233b06b49ee260e18d8
+22,Borivali Hospital & Research Centre,18.923409,72.916947,Phone: +919595806466 | Email: bb.borivali_hospital_and_research@raktshak.org,Borivali,57e41ad0b869f304a5f389d6309886fd4af00ad0eb65d9b80a2718296a4d7924
+23,Wockhardt Charitable Hospital,19.233878,72.774911,Phone: +918820280353 | Email: bb.wockhardt_charitable_hospital@raktshak.org,Wockhardt,cb28ee2c6a39b596a91cc27512ced79734c926decae35fa7607e9139c126b81b
+24,Panvel Memorial Hospital,18.950561,73.002297,Phone: +919635312628 | Email: bb.panvel_memorial_hospital@raktshak.org,Panvel,e60065a69956470874126963b958402e358e8010d0a93b3d480b8ca0291d69e9
+25,Kurla Hospital & Research Centre,19.160859,73.045565,Phone: +918226815105 | Email: bb.kurla_hospital_and_research_ce@raktshak.org,Kurla,deec9f56e8f1fa5fa4ac5beb98c10466421e6a021f9109478caa4599e6cda0b8
+26,Dadar Medical Institute,19.045509,72.998899,Phone: +919788953098 | Email: bb.dadar_medical_institute@raktshak.org,Dadar,f7d89cffb42429b048355d7ca0a0e2b9e4b8dc437c3c1b5e956ad432259f8645
+27,Colaba Memorial Hospital,19.190843,73.004558,Phone: +919999013548 | Email: bb.colaba_memorial_hospital@raktshak.org,Colaba,abb2d28a6de6fca4948eda3c2efd92b135cd0ddace80a8c99d4c53eeb04e4847
+28,Bandra Medical Institute,19.229445,72.918154,Phone: +919635586041 | Email: bb.bandra_medical_institute@raktshak.org,Bandra,c1fb96948e0dea7b2e68a0e036629ce65c5b56c2dec6413de75516f409183846
+29,Borivali Healthcare Centre,18.942441,72.882058,Phone: +919150918697 | Email: bb.borivali_healthcare_centre@raktshak.org,Borivali,30e571099e56ce1d77c2bff1a2c15a8324d6d4ce309374437dba6c9598338dfc
+30,Vikhroli Memorial Hospital,18.987716,72.98882,Phone: +918755471825 | Email: bb.vikhroli_memorial_hospital@raktshak.org,Vikhroli,c9272cbe52e8f0c6316d2e0865143f05e5b888ec479832fced2c9e73eff3c87c
+31,Apollo Hospital & Research Centre,19.007222,72.883435,Phone: +917803298713 | Email: bb.apollo_hospital_and_research_c@raktshak.org,Apollo,4b4115c76c8e3a4ecfce4d9b15c61560f6a2120caa99554457c39b9e38e0551e
+32,Santacruz Memorial Hospital,19.22698,72.804064,Phone: +918376271749 | Email: bb.santacruz_memorial_hospital@raktshak.org,Santacruz,46185176a8c1e26c6bab02ce08dcf5f0e87b9f41fe66eba0a251adbbf2d7c476
+33,Tata Memorial Charitable Hospital,18.980315,72.996145,Phone: +918428877485 | Email: bb.tata_memorial_charitable_hospi@raktshak.org,Tata,1d46a04d072b1a73a3dc2de3e67cf18ab88df8dc7e08b8be51446186cfd42dae
+34,Ghatkopar Super Speciality Hospital,19.242148,73.001596,Phone: +917871286066 | Email: bb.ghatkopar_super_speciality_hos@raktshak.org,Ghatkopar,f7693d118de9e96cb956064dfba0af2843d9df8e0a9109c843691b97314df2fc
+35,Apex Blood Bank & Trauma Centre,18.963155,72.864565,Phone: +918384279000 | Email: bb.apex_blood_bank_and_trauma_cen@raktshak.org,Apex,6f922cde4bb34c0aa450e627e8097b39b074109778a6ef534d58902adeb08c0a
+36,Dadar Hospital & Research Centre,19.165014,73.067079,Phone: +919303102686 | Email: bb.dadar_hospital_and_research_ce@raktshak.org,Dadar,4265a14b26c3b15a224b83cea92d791cdddc5705fa8a8653dd9ea1f920bd0dea
+37,Jupiter Super Speciality Hospital,18.931916,73.025057,Phone: +919500581683 | Email: bb.jupiter_super_speciality_hospi@raktshak.org,Jupiter,e345bfb7c80358ecf24aeec7ccc5ef4e51d3161e7ce5f03623fb1c42b5b97ca1
+38,Santacruz Multi Speciality Hospital,19.269677,72.967841,Phone: +918318362748 | Email: bb.santacruz_multi_speciality_hos@raktshak.org,Santacruz,f2e67caf9a609142bc27848702a4749d3363980bd815eff2a78b96f3e085ef25
+39,Kharghar Healthcare Centre,19.187309,72.948844,Phone: +918237269604 | Email: bb.kharghar_healthcare_centre@raktshak.org,Kharghar,0f4c94c1d89a068ea1b6f34ba49df7188c397b32bf0d3a06f60afbe90bb03763
+40,Kokilaben Charitable Hospital,19.034615,72.931212,Phone: +917741226163 | Email: bb.kokilaben_charitable_hospital@raktshak.org,Kokilaben,5fb721a26143fb8cef4e6847d1d5c4cb468553c95e835f7d0c63b1eddc19ef97
+41,Sanjeevani Hospital & Research Centre,18.93765,72.958051,Phone: +919365404219 | Email: bb.sanjeevani_hospital_and_resear@raktshak.org,Sanjeevani,39f8533d21e9bc9bb537ccc8ab7c38809719981a7071bff72b9c863a5648312f
+42,Sion Hospital & Research Centre,19.145088,73.024167,Phone: +918433474085 | Email: bb.sion_hospital_and_research_cen@raktshak.org,Sion,4628534417ed21ebaeeef28d84eeb4f602847fb9a31a7f5e9a4becbb0a99b46a
+43,Mahim Blood Bank & Trauma Centre,18.955855,73.003705,Phone: +917081820034 | Email: bb.mahim_blood_bank_and_trauma_ce@raktshak.org,Mahim,ef01fc8468b6feaf814ee0c94300b161c26a06ed3fe318eea3cf4ad1e1958541
+44,Santacruz Healthcare Centre,19.052118,73.002402,Phone: +918369074773 | Email: bb.santacruz_healthcare_centre@raktshak.org,Santacruz,2928551bf109ef8b40ce8f97d2a58e0aea490c178f2db8d9c929809bdcfd6766
+45,Ghatkopar Memorial Hospital,19.221456,72.797239,Phone: +918431912707 | Email: bb.ghatkopar_memorial_hospital@raktshak.org,Ghatkopar,ef5ed52a22dd57edf6d2af57d335fd758e7865122a63bec3e4cce4155fe9336c
+46,CareFirst General Hospital,19.20339,72.955087,Phone: +919981652102 | Email: bb.carefirst_general_hospital@raktshak.org,CareFirst,45c09338440201c7c4d2c987a00e00f3a15524c1c2c61e83a690c19fe47085b0
+47,Worli Memorial Hospital,19.020892,73.054657,Phone: +919949333414 | Email: bb.worli_memorial_hospital@raktshak.org,Worli,36e139b22cd3c43fef0327793d005d48b30970ae562f7f7ea5bc997118026529
+48,Hinduja Blood Bank & Trauma Centre,19.082386,72.961737,Phone: +917054800940 | Email: bb.hinduja_blood_bank_and_trauma_@raktshak.org,Hinduja,539a62c33b272a9932c23ec21f803781b74f86ae1b00b9c3e6ec5d9413da07ea
+49,Vikhroli General Hospital,19.137602,73.025706,Phone: +919835069446 | Email: bb.vikhroli_general_hospital@raktshak.org,Vikhroli,f62dc4d3b4db8693ed1ebc24a41514bae40547928e22596042e8e07dd4af68d8
+50,Jupiter Memorial Hospital,19.0872,72.974406,Phone: +919848400806 | Email: bb.jupiter_memorial_hospital@raktshak.org,Jupiter,a3660441397e87397f4c972840cc4835fccb51aefd05c090e80157c37600a2aa
